@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="markTitle markDesc">
+  <title id="markTitle">Site icon</title>
+  <desc id="markDesc">Abstract blog icon using a warm accent palette.</desc>
+  <rect width="64" height="64" rx="18" fill="#fff4e8"/>
+  <path d="M17 17h19c7.18 0 13 5.82 13 13v17H30c-7.18 0-13-5.82-13-13Z" fill="#c96139"/>
+  <circle cx="42" cy="22" r="8" fill="#1c6b64"/>
+</svg>

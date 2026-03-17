@@ -1,0 +1,15 @@
+- class_name: 先放几个参考站点
+  class_desc: 这里先放建站相关链接，等你的站点信息补全后，再替换成正式友链。
+  link_list:
+    - name: Hexo
+      link: https://hexo.io/
+      avatar: /img/link-placeholder.svg
+      descr: 静态博客框架
+    - name: Butterfly
+      link: https://butterfly.js.org/
+      avatar: /img/link-placeholder.svg
+      descr: 当前站点使用的 Hexo 主题
+    - name: GitHub Pages
+      link: https://pages.github.com/
+      avatar: /img/link-placeholder.svg
+      descr: 你计划使用的部署平台

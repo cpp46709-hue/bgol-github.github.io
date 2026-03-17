@@ -1,0 +1,119 @@
+# Hexo Configuration
+# Docs: https://hexo.io/docs/configuration.html
+
+# Site
+title: 个人博客
+subtitle: 慢慢写，慢慢长大
+description: 记录博客随笔、心头好与生活分享的个人空间。
+keywords:
+  - 个人博客
+  - Hexo
+  - 生活分享
+  - 心头好
+author: 站长
+language: zh-CN
+timezone: Asia/Shanghai
+
+# URL
+# 当前仓库是项目页仓库，最终地址会是：
+# https://cpp46709-hue.github.io/bgol-github.github.io/
+url: https://cpp46709-hue.github.io/bgol-github.github.io
+root: /bgol-github.github.io/
+permalink: posts/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: false
+  trailing_html: false
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: false
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: true
+prismjs:
+  preprocess: true
+  line_number: false
+  tab_replace: ''
+
+# Home page
+index_generator:
+  path: ''
+  per_page: 6
+  order_by: -date
+
+# Category & Tag
+default_category: 博客
+category_map:
+tag_map:
+
+# Metadata elements
+meta_generator: true
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: 'mtime'
+
+# Pagination
+per_page: 6
+pagination_dir: page
+
+# Include / Exclude file(s)
+include:
+exclude:
+ignore:
+
+# Extensions
+theme: butterfly
+
+# Plugins
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html
+
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  content: true
+
+sitemap:
+  path: sitemap.xml
+
+baidusitemap:
+  path: baidusitemap.xml
+
+marked:
+  prependRoot: true
+
+# Deployment
+# GitHub Pages 采用 .github/workflows/pages.yml 自动部署。
+deploy:
+  type: ''

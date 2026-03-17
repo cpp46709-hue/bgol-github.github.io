@@ -1,0 +1,280 @@
+nav:
+  display_title: true
+  display_post_title: true
+  fixed: true
+
+menu:
+  首页: / || fas fa-house
+  博客: / || fas fa-pen-nib
+  心头好: /categories/心头好/ || fas fa-heart
+  生活分享: /categories/生活分享/ || fas fa-seedling
+  日记: /diary/ || fas fa-lock
+  友链: /link/ || fas fa-link
+  关于: /about/ || fas fa-user
+
+favicon: /img/site-mark.svg
+
+avatar:
+  img: /img/site-avatar.svg
+  effect: true
+
+disable_top_img: false
+default_top_img: false
+index_img: /img/hero-home.svg
+archive_img: /img/hero-archive.svg
+tag_img: /img/hero-category.svg
+category_img: /img/hero-category.svg
+footer_img: false
+
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: false
+    tags: false
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+index_site_info_top: 42%
+index_top_img_height: 72vh
+
+subtitle:
+  enable: true
+  effect: true
+  source: false
+  sub:
+    - 把喜欢的事写下来
+    - 把日常认真过一遍
+    - 先搭起来，再慢慢长大
+
+index_layout: 3
+index_post_content:
+  method: 2
+  length: 160
+
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+  style_simple: true
+  scroll_percent: true
+
+post_copyright:
+  enable: true
+  decode: false
+  author_href:
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+reward:
+  enable: false
+
+related_post:
+  enable: true
+  limit: 4
+  date_type: created
+
+post_pagination: 1
+
+footer:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: true
+  custom_text: 主页先上线，内容再慢慢补齐。
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: 这里会逐步长成一个真正属于自己的博客。
+    button:
+      enable: false
+      icon: fab fa-github
+      text: GitHub
+      link:
+  card_announcement:
+    enable: true
+    content: 当前版本先完成博客骨架、栏目和 GitHub Pages 部署能力。
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+  card_categories:
+    enable: true
+    limit: 10
+    expand: none
+  card_tags:
+    enable: true
+    limit: 30
+    color: false
+    orderby: random
+    order: 1
+  card_archives:
+    enable: true
+    type: monthly
+    format: YYYY 年 MM 月
+    order: -1
+    limit: 8
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: false
+    runtime_date: 2026/03/17 00:00:00
+
+translate:
+  enable: true
+  default: 简
+  defaultEncoding: 2
+  translateDelay: 0
+  msgToTraditionalChinese: 繁
+  msgToSimplifiedChinese: 简
+
+readmode: true
+
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+
+rightside_scroll_percent: true
+
+copy:
+  enable: true
+  copyright:
+    enable: false
+    limit_count: 150
+
+busuanzi:
+  site_uv: true
+  site_pv: true
+  page_pv: true
+
+search:
+  use: local_search
+  placeholder: 搜索博客、心头好和生活分享
+  local_search:
+    preload: false
+    top_n_per_article: 2
+    unescape: false
+    pagination:
+      enable: true
+      hitsPerPage: 6
+
+share:
+  use: sharejs
+  sharejs:
+    sites: x,wechat,weibo,qq
+
+comments:
+  use:
+  text: true
+  lazyload: false
+  count: false
+  card_post_count: false
+
+baidu_analytics:
+google_analytics:
+cloudflare_analytics:
+microsoft_clarity:
+
+umami_analytics:
+  enable: false
+  serverURL:
+  script_name: script.js
+  website_id:
+  option:
+  UV_PV:
+    site_uv: false
+    site_pv: false
+    page_pv: false
+    token:
+
+theme_color:
+  enable: true
+  main: "#c96139"
+  paginator: "#1c6b64"
+  button_hover: "#ef8354"
+  text_selection: "#f4d5b6"
+  link_color: "#52616b"
+  meta_color: "#7c756b"
+  hr_color: "#d7c0ae"
+  code_foreground: "#b64a2d"
+  code_background: "rgba(116, 84, 66, 0.08)"
+  toc_color: "#1c6b64"
+  blockquote_padding_color: "#c96139"
+  blockquote_background_color: "#fff2e6"
+  scrollbar_color: "#c96139"
+  meta_theme_color_light: "#fff8f1"
+  meta_theme_color_dark: "#1f1c1a"
+
+category_ui: index
+tag_ui: index
+rounded_corners_ui: true
+text_align_justify: false
+
+mask:
+  header: true
+  footer: false
+
+preloader:
+  enable: true
+  source: 1
+
+enter_transitions: true
+display_mode: light
+
+font:
+  global_font_size: 16px
+  code_font_size: 14px
+  font_family: "'Noto Serif SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+  code_font_family: "'JetBrains Mono', 'Fira Code', Consolas, monospace"
+
+blog_title_font:
+  font_family: "'Noto Serif SC', 'Times New Roman', serif"
+
+lightbox: medium_zoom
+
+note:
+  style: flat
+  icons: true
+  border_radius: 6
+  light_bg_offset: 0
+
+instantpage: true
+
+lazyload:
+  enable: true
+  native: false
+  field: site
+  placeholder:
+  blur: false
+
+Open_Graph_meta:
+  enable: true
+
+structured_data:
+  enable: true
+  alternate_name:
+    - 个人博客
+
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/custom.css">

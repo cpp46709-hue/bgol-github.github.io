@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="heroHomeTitle heroHomeDesc">
+  <title id="heroHomeTitle">Homepage hero background</title>
+  <desc id="heroHomeDesc">Warm layered abstract shapes for the homepage.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4e6"/>
+      <stop offset="45%" stop-color="#f3dcc2"/>
+      <stop offset="100%" stop-color="#dca47a"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef7ee" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f2b889" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c96139" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1c6b64" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1250" cy="220" r="170" fill="url(#orb)"/>
+  <circle cx="1320" cy="190" r="75" fill="#fffaf5" fill-opacity="0.72"/>
+  <path d="M0 620C170 540 322 496 458 500c139 4 223 58 344 67 133 10 234-33 346-76 129-49 265-83 452-47v456H0Z" fill="#fff8f1" fill-opacity="0.92"/>
+  <path d="M0 700C163 654 294 626 442 628c168 2 252 72 392 69 146-3 246-84 374-119 118-32 244-25 392 18v304H0Z" fill="url(#wave)" fill-opacity="0.18"/>
+  <path d="M160 188c132-71 278-83 436-34 56 17 107 43 152 78-153-16-281-4-387 36-114 42-218 115-308 220-22-58-25-117-7-177 27-56 65-97 114-123Z" fill="#fff9f2" fill-opacity="0.64"/>
+</svg>
